@@ -1,3 +1,3 @@
 Welcome to the crudwired wiki!
 
-[I'm a relative reference to a repository file](../readme.md)
+[I'm a relative reference to a repository file](/readme.md)
